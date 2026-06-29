@@ -25,7 +25,7 @@ A professional Tic Tac Toe desktop game built with Python & Tkinter, featuring a
 
 🏆 Tournament Mode (Custom number of rounds)
 
-📊 Live Scoreboard
+📊 Live Scoreboard.
 
 🎨 Modern GUI with colors & winner highlight
 
