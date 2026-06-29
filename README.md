@@ -21,7 +21,7 @@ A professional Tic Tac Toe desktop game built with Python & Tkinter, featuring a
 
 🧠 Unbeatable AI (Minimax Algorithm)
 
-👤 Human vs 🤖 Computer (AI)
+👤 Human vs 🤖 Computer (AI)    <........>
 
 🏆 Tournament Mode (Custom number of rounds)
 
